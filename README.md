@@ -1,1 +1,1 @@
-# QuickBg!
+# QuickBg
